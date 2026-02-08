@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Anna ❤️</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <canvas id="heartsCanvas" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Music: if it's mp4 audio keep audio/mp4. If mp3, rename + set audio/mpeg -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="Menu.mp4" type="audio/mp4">
+  </audio>
+
+  <main class="shell">
+    <section class="card" aria-live="polite">
+
+      <!-- SPLASH / START -->
+      <div id="screen-start" class="screen active">
+        <div class="photo glow pulse">
+          <div class="heart">
+            <img src="photo1.jpg" alt="Anna" />
+          </div>
+        </div>
+
+        <h1 class="name">
+          <span class="script">Anna</span>
+          <span class="rest">Bobson Kamara</span>
+        </h1>
+
+        <p class="hint" id="startHint">Tap anywhere to begin…</p>
+        <button class="primary" id="startBtn" type="button">Start ❤️</button>
+        <p class="tiny">Best experienced with sound.</p>
+      </div>
+
+      <!-- QUOTE 1 -->
+      <div id="screen-quote1" class="screen hidden">
+        <div class="photo glow pulse">
+          <div class="heart">
+            <img src="photo5.jpg" alt="Us" />
+          </div>
+        </div>
+        <p class="quote big">“If love had a sound,</p>
+        <p class="quote big">it would be your name.”</p>
+        <p class="quote sub">I made this just for you.</p>
+        <p class="tap-hint">Tap to continue…</p>
+      </div>
+
+      <!-- QUOTE 2 -->
+      <div id="screen-quote2" class="screen hidden">
+        <div class="photo glow pulse">
+          <div class="heart">
+            <img src="photo5.jpg" alt="Us" />
+          </div>
+        </div>
+        <p class="quote big">“You don’t just enter a room…</p>
+        <p class="quote big">you change it.”</p>
+        <p class="quote sub">And I love that about you.</p>
+        <p class="tap-hint">Tap to continue…</p>
+      </div>
+
+      <!-- QUOTE 3 -->
+      <div id="screen-quote3" class="screen hidden">
+        <div class="photo glow pulse">
+          <div class="heart">
+            <img src="photo5.jpg" alt="Us" />
+          </div>
+        </div>
+        <p class="quote big">“I like you in the quiet moments…</p>
+        <p class="quote big">and in the loud ones too.”</p>
+        <p class="quote sub">You feel like home.</p>
+        <p class="tap-hint">Tap to continue…</p>
+      </div>
+
+      <!-- QUOTE 4 -->
+      <div id="screen-quote4" class="screen hidden">
+        <div class="photo glow pulse">
+          <div class="heart">
+            <img src="photo5.jpg" alt="Us" />
+          </div>
+        </div>
+        <p class="quote big">“Your smile is my favorite kind of peace.”</p>
+        <p class="quote sub">I could choose you a thousand times.</p>
+        <p class="tap-hint">Tap to continue…</p>
+      </div>
+
+      <!-- QUOTE 5 -->
+      <div id="screen-quote5" class="screen hidden">
+        <div class="photo glow pulse">
+          <div class="heart">
+            <img src="photo5.jpg" alt="Us" />
+          </div>
+        </div>
+        <p class="quote big">“I don’t want perfect…</p>
+        <p class="quote big">I want you.”</p>
+        <p class="quote sub">Always.</p>
+        <p class="tap-hint">Tap to continue…</p>
+      </div>
+
+      <!-- QUESTION -->
+      <div id="screen-question" class="screen hidden">
+        <div class="photo glow pulse">
+          <div class="heart">
+            <img src="photo2.jpg" alt="My Love" />
+          </div>
+        </div>
+
+        <h2 class="question">Will you be my Valentine?</h2>
+        <p class="subline">Don’t overthink it… just follow your heart 😌</p>
+
+        <div class="actions">
+          <button id="yesBtn" class="primary" type="button">YES 💖</button>
+          <button id="noBtn" class="secondary" type="button">NO</button>
+        </div>
+      </div>
+
+      <!-- PERSISTENCE -->
+      <div id="screen-persist" class="screen hidden">
+        <div class="photo glow pulse">
+          <div class="heart">
+            <img src="photo3.jpg" alt="Please?" />
+          </div>
+        </div>
+
+        <h2 class="question">Are you absolutely sure?</h2>
+        <p class="subline">Because I’m very sure about you.</p>
+
+        <div class="actions">
+          <button id="yesBtn2" class="primary" type="button">OKAY YES ❤️</button>
+          <button id="backBtn" class="secondary" type="button">Wait… go back</button>
+        </div>
+      </div>
+
+      <!-- SUCCESS -->
+      <div id="screen-success" class="screen hidden">
+        <div class="photo glow pulse">
+          <div class="heart">
+            <img src="photo4.jpg" alt="Us" />
+          </div>
+        </div>
+
+        <h2 class="success">You just made me the happiest person.</h2>
+        <p class="final">“You’re my favorite notification.”</p>
+
+        <div class="actions single">
+          <button id="replayBtn" class="primary" type="button">Replay ✨</button>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
